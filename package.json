@@ -1,0 +1,8 @@
+{
+  "name": "chinese-reminder",
+  "version": "1.0.0",
+  "description": "OpenCode plugin: auto-prepend Chinese thinking reminder to every user message",
+  "main": "plugin.js",
+  "keywords": ["opencode", "plugin", "chinese", "thinking"],
+  "license": "MIT"
+}
